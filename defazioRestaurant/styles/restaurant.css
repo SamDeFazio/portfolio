@@ -1,0 +1,44 @@
+/*Sam DeFazio*/
+
+body {
+    background-color: white;
+    margin: 0px;
+    padding: 0px;
+}
+ 
+H5 {
+    color: red;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+h2 {
+    text-align: center;
+    text-decoration: underline;
+        
+}
+
+h1 { 
+text-align-last: center;
+    text-decoration: underline
+}
+
+h3 {
+    text-align: center
+}
+
+p {
+    text-align: center;
+    font-family: 'times new roman'
+}
+
+.flex-container {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically (requires container height) */
+  height:20; /* Optional: full viewport height */
+  size: landscape
+}
+
+
+
+
